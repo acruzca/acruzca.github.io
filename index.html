@@ -15,19 +15,17 @@
         <meta property="og:image" content="https://acruzca.github.io/assets/img/antonioRedonda.png" />
         <title>Antonio Cruz Cánovas | Consultor funcional sénior y Project Manager TI</title>
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:600,700&display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic&display=swap" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/portfolio-theme.css" rel="stylesheet" />
     </head>
     <body id="inicio">
         <a class="visually-hidden-focusable skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 
-        <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Navegación principal">
+        <nav class="navbar navbar-expand-lg sticky-top" id="mainNav" aria-label="Navegación principal">
             <div class="container">
                 <a class="navbar-brand" href="#inicio">Antonio Cruz Cánovas</a>
-                <button class="navbar-toggler text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
                     Menú
                 </button>
                 <div class="collapse navbar-collapse" id="navbarResponsive">
@@ -42,25 +40,27 @@
             </div>
         </nav>
 
-        <main id="contenido-principal">
-            <header class="masthead text-white">
+        <main id="contenido-principal" tabindex="-1">
+            <header class="masthead">
                 <div class="container">
                     <div class="row align-items-center g-4 g-lg-5">
-                        <div class="col-12 col-lg-4 text-center">
-                            <img class="masthead-avatar shadow" src="assets/img/antonioRedonda.png" width="220" height="220" alt="Fotografía profesional de Antonio Cruz Cánovas" fetchpriority="high" />
+                        <div class="col-12 col-lg-4 order-lg-2">
+                            <div class="portrait-frame">
+                            <img class="masthead-avatar" src="assets/img/antonioRedonda.png" width="220" height="220" alt="Fotografía profesional de Antonio Cruz Cánovas" fetchpriority="high" />
+                            </div>
                         </div>
-                        <div class="col-12 col-lg-8 text-center text-lg-start">
+                        <div class="col-12 col-lg-8 order-first order-lg-1">
                             <p class="hero-eyebrow text-uppercase mb-2">Transformación digital · Sector público · Inteligencia artificial · Automatización</p>
-                            <h1 class="masthead-title fw-bold mb-2">Antonio Cruz Cánovas</h1>
+                            <h1 class="masthead-title mb-2">Antonio Cruz Cánovas</h1>
                             <p class="masthead-role mb-3">Consultor funcional sénior | Project Manager TI</p>
                             <p class="masthead-summary mb-4">
                                 Más de 25 años impulsando soluciones tecnológicas que conectan necesidades de negocio, diseño funcional y dirección de proyectos, con especial foco en la modernización de las administraciones públicas y la aplicación práctica de datos e inteligencia artificial.
                             </p>
-                            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                            <div class="d-flex flex-wrap gap-3 justify-content-start">
                                 <a class="btn btn-hero-primary btn-lg px-4" href="https://www.linkedin.com/in/antoniocruzcanovas/" target="_blank" rel="noopener noreferrer">
                                     <svg class="icon-inline me-2" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>Perfil en LinkedIn
                                 </a>
-                                <a class="btn btn-outline-light btn-lg px-4" href="https://github.com/acruzca" target="_blank" rel="noopener noreferrer">
+                                <a class="btn btn-corp-outline btn-lg px-4" href="https://github.com/acruzca" target="_blank" rel="noopener noreferrer">
                                     <svg class="icon-inline me-2" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>Repositorios en GitHub
                                 </a>
                             </div>
@@ -69,7 +69,7 @@
                 </div>
             </header>
 
-            <section class="page-section bg-white" id="perfil" aria-labelledby="titulo-perfil">
+            <section class="page-section bg-white" id="perfil" tabindex="-1" aria-labelledby="titulo-perfil">
                 <div class="container">
                     <div class="section-header mb-5">
                         <h2 id="titulo-perfil" class="section-title">Perfil y trayectoria profesional</h2>
@@ -98,7 +98,7 @@
 
                     <div class="row g-4 g-lg-5">
                         <div class="col-12 col-lg-7">
-                            <h3 class="h5 fw-bold text-corp-dark mb-3">Presentación profesional</h3>
+                            <h3 class="text-corp-dark mb-3">Presentación profesional</h3>
                             <p class="lead text-corp-body">
                                 Soy consultor funcional sénior y Project Manager con más de 25 años de experiencia en tecnologías de la información, incluyendo aproximadamente 10 años en la dirección y gestión de proyectos tecnológicos.
                             </p>
@@ -112,7 +112,7 @@
                                 Actualmente complemento mi experiencia profesional con una especialización en Inteligencia Artificial y Big Data, orientada a la automatización de procesos, el análisis de datos y la aplicación práctica de nuevas tecnologías.
                             </p>
 
-                            <h3 class="h5 fw-bold text-corp-dark mb-3">Principales áreas de responsabilidad</h3>
+                            <h3 class="text-corp-dark mb-3">Principales áreas de responsabilidad</h3>
                             <ul class="responsibility-list mb-0">
                                 <li>Consultoría funcional y toma de requisitos con interlocutores de negocio y administraciones públicas.</li>
                                 <li>Análisis de requisitos y diseño funcional de aplicaciones y servicios digitales.</li>
@@ -125,25 +125,25 @@
 
                         <div class="col-12 col-lg-5">
                             <div class="career-panel p-4 rounded-3 h-100">
-                                <h3 class="h5 fw-bold text-corp-dark mb-4">Trayectoria profesional resumida</h3>
+                                <h3 class="text-corp-dark mb-4">Trayectoria profesional resumida</h3>
                                 <div class="timeline">
                                     <article class="timeline-item">
                                         <span class="timeline-period">Diciembre de 2025 – Actualidad</span>
-                                        <h4 class="h6 fw-bold mb-1">Consultor funcional · Altia</h4>
+                                        <h4 class="mb-1">Consultor funcional · Altia</h4>
                                         <p class="small text-muted mb-0">
                                             Participación en proyectos tecnológicos de transformación digital para el sector público.
                                         </p>
                                     </article>
                                     <article class="timeline-item">
                                         <span class="timeline-period">2015 – 2024</span>
-                                        <h4 class="h6 fw-bold mb-1">Solutions Project Manager · NTT DATA</h4>
+                                        <h4 class="mb-1">Solutions Project Manager · NTT DATA</h4>
                                         <p class="small text-muted mb-0">
                                             Dirección de proyectos tecnológicos, coordinación de equipos y seguimiento de soluciones.
                                         </p>
                                     </article>
                                     <article class="timeline-item mb-0">
                                         <span class="timeline-period">Etapa previa</span>
-                                        <h4 class="h6 fw-bold mb-1">Trayectoria anterior en el sector TI</h4>
+                                        <h4 class="mb-1">Trayectoria anterior en el sector TI</h4>
                                         <p class="small text-muted mb-0">
                                             Experiencia previa desarrollada en distintas compañías tecnológicas, entre ellas Entelgy, Garben, DataHost, Rastertech, TICTUM y Sony CE.
                                         </p>
@@ -160,7 +160,7 @@
                 </div>
             </section>
 
-            <section class="page-section bg-corp-light" id="competencias" aria-labelledby="titulo-competencias">
+            <section class="page-section bg-corp-light" id="competencias" tabindex="-1" aria-labelledby="titulo-competencias">
                 <div class="container">
                     <div class="section-header mb-5">
                         <h2 id="titulo-competencias" class="section-title">Competencias</h2>
@@ -170,7 +170,7 @@
                     <div class="row g-4">
                         <div class="col-12 col-md-6 col-lg-4">
                             <article class="corp-card h-100 p-4">
-                                <h3 class="h5 fw-bold text-corp-dark mb-3">Consultoría funcional</h3>
+                                <h3 class="text-corp-dark mb-3">Consultoría funcional</h3>
                                 <ul class="competency-list mb-0">
                                     <li>Toma y análisis de requisitos de negocio</li>
                                     <li>Diseño funcional de aplicaciones</li>
@@ -183,7 +183,7 @@
 
                         <div class="col-12 col-md-6 col-lg-4">
                             <article class="corp-card h-100 p-4">
-                                <h3 class="h5 fw-bold text-corp-dark mb-3">Dirección de proyectos</h3>
+                                <h3 class="text-corp-dark mb-3">Dirección de proyectos</h3>
                                 <ul class="competency-list mb-0">
                                     <li>Planificación, alcance y seguimiento de proyectos TI</li>
                                     <li>Coordinación de equipos técnicos y funcionales</li>
@@ -196,7 +196,7 @@
 
                         <div class="col-12 col-md-6 col-lg-4">
                             <article class="corp-card h-100 p-4">
-                                <h3 class="h5 fw-bold text-corp-dark mb-3">Transformación digital y sector público</h3>
+                                <h3 class="text-corp-dark mb-3">Transformación digital y sector público</h3>
                                 <ul class="competency-list mb-0">
                                     <li>Proyectos tecnológicos para administraciones públicas</li>
                                     <li>Digitalización y simplificación de procedimientos</li>
@@ -208,7 +208,7 @@
 
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
-                                <h3 class="h5 fw-bold text-corp-dark mb-3">Desarrollo y arquitectura tecnológica</h3>
+                                <h3 class="text-corp-dark mb-3">Desarrollo y arquitectura tecnológica</h3>
                                 <ul class="competency-list mb-0">
                                     <li>Desarrollo de aplicaciones web (HTML5, CSS3, JavaScript)</li>
                                     <li>Comprensión técnica de arquitecturas web e integración de sistemas</li>
@@ -220,7 +220,7 @@
 
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
-                                <h3 class="h5 fw-bold text-corp-dark mb-3">Inteligencia artificial, Big Data y automatización</h3>
+                                <h3 class="text-corp-dark mb-3">Inteligencia artificial, Big Data y automatización</h3>
                                 <ul class="competency-list mb-0">
                                     <li>Análisis exploratorio y tratamiento de datos con Python y pandas</li>
                                     <li>Modelos supervisados de clasificación y regresión con scikit-learn</li>
@@ -233,7 +233,7 @@
                 </div>
             </section>
 
-            <section class="page-section bg-white" id="formacion" aria-labelledby="titulo-formacion">
+            <section class="page-section bg-white" id="formacion" tabindex="-1" aria-labelledby="titulo-formacion">
                 <div class="container">
                     <div class="section-header mb-5">
                         <h2 id="titulo-formacion" class="section-title">Formación</h2>
@@ -247,7 +247,7 @@
                                     <span class="badge-status badge-in-progress">En curso · 2026–2027</span>
                                     <span class="small fw-bold text-corp-medium">600 horas</span>
                                 </div>
-                                <h3 class="h5 fw-bold text-corp-dark mb-1">Curso de Especialización en Inteligencia Artificial y Big Data</h3>
+                                <h3 class="text-corp-dark mb-1">Curso de Especialización en Inteligencia Artificial y Big Data</h3>
                                 <p class="mb-0 text-muted">
                                     Formación especializada actualmente en curso, orientada al análisis de datos, aprendizaje automático, arquitecturas Big Data y aplicación práctica de soluciones de inteligencia artificial.
                                 </p>
@@ -257,7 +257,7 @@
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
                                 <p class="small fw-bold text-corp-medium text-uppercase mb-1">Posgrado</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Máster en Transformación Digital</h3>
+                                <h3 class="text-corp-dark mb-2">Máster en Transformación Digital</h3>
                                 <p class="small text-muted mb-0">Estrategia digital, modernización organizativa e incorporación de tecnologías en procesos de negocio.</p>
                             </article>
                         </div>
@@ -265,7 +265,7 @@
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
                                 <p class="small fw-bold text-corp-medium text-uppercase mb-1">Universidad Rey Juan Carlos · 16 ECTS</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Experto en competencias de digitalización, innovación y tecnología en el ecosistema del deporte</h3>
+                                <h3 class="text-corp-dark mb-2">Experto en competencias de digitalización, innovación y tecnología en el ecosistema del deporte</h3>
                                 <p class="small text-muted mb-0">Título universitario enfocado en innovación tecnológica, digitalización y gestión aplicada.</p>
                             </article>
                         </div>
@@ -273,7 +273,7 @@
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
                                 <p class="small fw-bold text-corp-medium text-uppercase mb-1">Formación universitaria · Nivel MECES 2</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Diplomatura en Ciencias Empresariales</h3>
+                                <h3 class="text-corp-dark mb-2">Diplomatura en Ciencias Empresariales</h3>
                                 <p class="small text-muted mb-0">Fundamentos de gestión empresarial, organización, economía y análisis de negocio.</p>
                             </article>
                         </div>
@@ -281,7 +281,7 @@
                         <div class="col-12 col-md-6">
                             <article class="corp-card h-100 p-4">
                                 <p class="small fw-bold text-corp-medium text-uppercase mb-1">Formación Profesional de Grado Superior</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Técnico Superior en Desarrollo de Aplicaciones Web</h3>
+                                <h3 class="text-corp-dark mb-2">Técnico Superior en Desarrollo de Aplicaciones Web</h3>
                                 <p class="small text-muted mb-0">Diseño, desarrollo e implantación de aplicaciones web sobre estándares abiertos.</p>
                             </article>
                         </div>
@@ -289,7 +289,7 @@
                 </div>
             </section>
 
-            <section class="page-section bg-corp-light" id="proyectos" aria-labelledby="titulo-proyectos">
+            <section class="page-section bg-corp-light" id="proyectos" tabindex="-1" aria-labelledby="titulo-proyectos">
                 <div class="container">
                     <div class="section-header mb-5">
                         <h2 id="titulo-proyectos" class="section-title">Proyectos y laboratorios tecnológicos</h2>
@@ -303,12 +303,12 @@
                                     <span class="project-tag tag-applied">Demostración técnica y aplicación a negocio</span>
                                     <span class="small text-muted">Python · pandas · scikit-learn · TF-IDF · GitHub Actions</span>
                                 </div>
-                                <h3 class="h4 fw-bold text-corp-dark mb-3">Análisis de datos y Machine Learning aplicados con Python</h3>
+                                <h3 class="text-corp-dark mb-3">Análisis de datos y Machine Learning aplicados con Python</h3>
                                 <p>
                                     Conjunto estructurado y reproducible de cinco modelos de análisis exploratorio, clasificación y regresión (<em>Iris</em>, <em>Titanic</em>, <em>Red Wine Quality</em>, <em>House Prices</em> e <em>IMDB Reviews</em>), validados automáticamente mediante pruebas unitarias y ejecución continua con datos sintéticos.
                                 </p>
                                 <div class="highlight-box p-3 rounded mb-4">
-                                    <h4 class="h6 fw-bold text-corp-dark mb-2">Caso aplicado a procesos de negocio: clasificación de solicitudes de soporte</h4>
+                                    <h4 class="text-corp-dark mb-2">Caso aplicado a procesos de negocio: clasificación de solicitudes de soporte</h4>
                                     <p class="small mb-0">
                                         Incluye una guía práctica orientada a operaciones que emplea datos sintéticos y vectorización de texto (TF-IDF) para identificar y priorizar incidencias potencialmente urgentes para revisión humana, ajustando umbrales de alerta según la capacidad operativa del equipo y evaluando precisión y exhaustividad (<em>recall</em>).
                                     </p>
@@ -326,7 +326,7 @@
                                     <span class="project-tag tag-personal">Proyecto personal</span>
                                 </div>
                                 <p class="small text-muted mb-2">HTML5 · CSS3 · JavaScript</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Demostraciones y aplicaciones Front-End</h3>
+                                <h3 class="text-corp-dark mb-2">Demostraciones y aplicaciones Front-End</h3>
                                 <p class="small text-muted flex-grow-1">
                                     Repositorio público de aplicaciones y demostraciones web desarrolladas con estándares abiertos, enfocado en código limpio, estructura modular y separación estricta respecto a entornos corporativos.
                                 </p>
@@ -342,7 +342,7 @@
                                     <span class="project-tag tag-lab">Laboratorio técnico</span>
                                 </div>
                                 <p class="small text-muted mb-2">Apache Pinot · Docker Compose · ZooKeeper</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Clúster analítico OLAP con Apache Pinot</h3>
+                                <h3 class="text-corp-dark mb-2">Clúster analítico OLAP con Apache Pinot</h3>
                                 <p class="small text-muted flex-grow-1">
                                     Entorno de laboratorio contenerizado para desplegar un clúster local de Apache Pinot, definir esquemas e ingerir datos para consulta analítica. Derivado con ajustes de configuración a partir de los repositorios de <a href="https://github.com/jmfdiazAL/pinot-cluster-docker" target="_blank" rel="noopener noreferrer">jmfdiazAL</a> y <a href="https://github.com/cnatsis/pinot-cluster-docker" target="_blank" rel="noopener noreferrer">cnatsis</a>.
                                 </p>
@@ -358,7 +358,7 @@
                                     <span class="project-tag tag-academic">Repositorio académico</span>
                                 </div>
                                 <p class="small text-muted mb-2">Python · Programación de IA</p>
-                                <h3 class="h5 fw-bold text-corp-dark mb-2">Prácticas de IA y Big Data (IABD)</h3>
+                                <h3 class="text-corp-dark mb-2">Prácticas de IA y Big Data (IABD)</h3>
                                 <p class="small text-muted flex-grow-1">
                                     Cuaderno académico de ejercicios y actividades prácticas de programación en Python desarrollados durante el Curso de Especialización en Inteligencia Artificial y Big Data.
                                 </p>
@@ -371,7 +371,7 @@
                 </div>
             </section>
 
-            <section class="page-section bg-white" id="contacto" aria-labelledby="titulo-contacto">
+            <section class="page-section bg-white" id="contacto" tabindex="-1" aria-labelledby="titulo-contacto">
                 <div class="container">
                     <div class="contact-panel p-4 p-lg-5 rounded-3 text-center">
                         <h2 id="titulo-contacto" class="section-title mb-3">Contacto</h2>
@@ -402,7 +402,7 @@
             </div>
         </footer>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/bootstrap-5.2.3.bundle.min.js"></script>
         <script src="js/scripts.js"></script>
     </body>
 </html>

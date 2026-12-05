@@ -2,50 +2,44 @@
 * Copyright 2013-2023 Start Bootstrap
 * Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-freelancer/blob/master/LICENSE)
 */
-// Comportamiento de navegación principal y cierre automático del menú móvil
 
-window.addEventListener('DOMContentLoaded', event => {
+const nav = document.getElementById("mainNav");
+const menu = document.getElementById("navbarResponsive");
+const toggle = nav.querySelector(".navbar-toggler");
+const collapse = bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false });
 
-    // Navbar shrink function
-    var navbarShrink = function () {
-        const navbarCollapsible = document.body.querySelector('#mainNav');
-        if (!navbarCollapsible) {
-            return;
-        }
-        if (window.scrollY === 0) {
-            navbarCollapsible.classList.remove('navbar-shrink')
-        } else {
-            navbarCollapsible.classList.add('navbar-shrink')
-        }
+new bootstrap.ScrollSpy(document.body, {
+    target: "#mainNav",
+    rootMargin: "0px 0px -40%",
+});
 
-    };
+function updateNavOffset() {
+    const mobile = toggle.getClientRects().length > 0;
+    const menuHeight = mobile ? menu.getBoundingClientRect().height : 0;
+    const height = nav.getBoundingClientRect().height - menuHeight;
+    document.documentElement.style.setProperty("--nav-offset", `${height}px`);
+}
 
-    // Shrink the navbar 
-    navbarShrink();
+const observer = new ResizeObserver(updateNavOffset);
+observer.observe(nav);
+updateNavOffset();
 
-    // Shrink the navbar when page is scrolled
-    document.addEventListener('scroll', navbarShrink);
+nav.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.classList.contains("show")) {
+        collapse.hide();
+        toggle.focus();
+    }
+});
 
-    // Activate Bootstrap scrollspy on the main nav element
-    const mainNav = document.body.querySelector('#mainNav');
-    if (mainNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#mainNav',
-            rootMargin: '0px 0px -40%',
-        });
-    };
+nav.addEventListener("click", event => {
+    const link = event.target.closest(".nav-link, .navbar-brand");
+    if (!link || !menu.classList.contains("show") || !toggle.getClientRects().length) return;
 
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
-        });
-    });
-
+    const target = document.getElementById(link.hash.slice(1));
+    if (target && target !== document.body) {
+        target.focus({ preventScroll: true });
+    } else {
+        toggle.focus();
+    }
+    collapse.hide();
 });

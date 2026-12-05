@@ -1,0 +1,55 @@
+name: Validar portfolio estático
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener el código
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+
+      - name: Validar JavaScript, anclas y recursos locales
+        run: |
+          node --check js/scripts.js
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          class Portfolio(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = set()
+                  self.anchors = []
+                  self.resources = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if "id" in attrs:
+                      assert attrs["id"] not in self.ids, f"ID duplicado: {attrs['id']}"
+                      self.ids.add(attrs["id"])
+                  if tag == "a" and attrs.get("href", "").startswith("#"):
+                      self.anchors.append(attrs["href"][1:])
+                  if tag in {"img", "script"} and "src" in attrs:
+                      self.resources.append(attrs["src"])
+                  if tag == "link" and attrs.get("rel") in {"stylesheet", "icon"}:
+                      self.resources.append(attrs["href"])
+
+          page = Portfolio()
+          page.feed(Path("index.html").read_text(encoding="utf-8"))
+          assert set(page.anchors) <= page.ids, set(page.anchors) - page.ids
+          for resource in page.resources:
+              url = urlsplit(resource)
+              assert not url.scheme and not url.netloc and Path(url.path).is_file(), resource
+          for font in Path("assets/fonts").glob("*.woff2"):
+              assert font.read_bytes().startswith(b"wOF2"), font
+          print("Anclas y recursos locales comprobados.")
+          PY
